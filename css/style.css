@@ -1,0 +1,202 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    font-family: 'Roboto';
+    background-image: url(../img/plano_de_fundo/fundo-branco.jpg);
+}
+
+
+
+/*----------HEADER--------------------*/
+
+.header-degrade {
+    background: linear-gradient(90deg, #FFD25A, #E4572E);
+}
+
+.menu-header {
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    padding: 0;
+    margin: 0;
+    align-items: center;
+}
+
+.menu-header li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.menu-header {
+    flex-wrap: wrap;
+}
+
+/*------------BANNER/HERO----------------*/
+
+@media (max-width: 768px) {
+    .hero-text {
+        font-size: 2.5rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-text {
+        font-size: 1.8rem;
+    }
+}
+
+.hero-banner {
+    background-image: url("../img/fotos_de_capa/investimentos.jpg");
+    background-size: cover;
+    background-position: center;
+    height: 350px;
+    width: 100%;
+    position: relative;
+    display: flex;
+}
+
+.hero-banner::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.35);
+}
+
+.hero-text {
+    color: white;
+    font-size: 4rem;
+    font-weight: bold;
+    margin-left: 20px;
+    margin-bottom: 170px;
+    position: relative;
+}
+
+
+/* -------------CARDS DE SALDO----------------- */
+
+.card-nexus {
+    background-color: #729B79;
+    color: white;
+    border-radius: 20px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.titulo-card {
+    font-size: 2rem;
+}
+
+.valor-card {
+    font-size: 2.4rem;
+}
+
+/* CARD DE AVISO */
+.card-aviso {
+    background-color: #E4572E;
+}
+
+.icone-aviso {
+    width: 60px;
+}
+
+.texto-aviso {
+    font-size: 1.2rem;
+    margin: 0;
+}
+
+@media (max-width: 576px) {
+    .titulo-card {
+        font-size: 1.4rem;
+    }
+
+    .valor-card {
+        font-size: 2rem;
+    }
+}
+
+
+
+/*----------CARDS DE METAS------------*/
+
+.titulo-metas {
+    font-weight: bold;
+    color: #264653;
+    margin-left: 10px;
+}
+
+.card-meta {
+    background-color: #F3E8EE;
+    border-radius: 16px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+    transition: transform .2s ease;
+}
+
+.card-meta:hover {
+    transform: scale(1.03);
+}
+
+.meta-foto {
+    width: 100%;
+    border-radius: 33px;
+}
+
+
+/*-----CARD INVESTIMENTO-----*/
+
+.grafico-invest {
+    width: 100%;
+    border-radius: 10px;
+    border-radius: 10px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+.card-invest {
+    background-color: #F3E8EE;
+    border-radius: 16px;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.15);
+    transition: .2s ease;
+}
+
+.card-invest:hover {
+    transform: scale(1.03);
+}
+
+.card-invest h4 {
+    margin-bottom: 8px;
+    color: 264653;
+}
+
+.card-invest p {
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+
+
+/*-----FOOTER-----*/
+
+.footer-nexus {
+    background: linear-gradient(90deg, #FFD25A, #E4572E);
+    color: white;
+}
+
+.footer-title {
+    margin-bottom: 8px;
+}
+
+.footer-text {
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+.footer-divider {
+    border-color: rgba(255, 255, 255, 0.4);
+}
+
+.footer-copy {
+    font-weight: 500;
+    font-size: 0.9rem;
+}
